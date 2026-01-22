@@ -1,0 +1,1739 @@
+
+*{
+    margin: 0;
+    padding: 0;
+}
+@keyframes hello {
+    from{
+        margin-bottom: 0px;
+
+    }
+    55%{
+        margin-bottom: 50px;
+    }
+    to{
+        margin-bottom: 0px;
+    }
+
+}
+.h{
+    animation: 1s ease;
+    animation-name: hello;
+}
+.e{
+        animation: 2s ease;
+        animation-name: hello;
+}
+.l{
+       animation: 3s ease;
+       animation-name: hello;
+}
+.l{
+        animation: 4s ease;
+        animation-name: hello;
+}
+.o{
+        animation: 5s ease;
+        animation-name: hello;
+}
+.hello{
+    display: flex;
+    width: 500px;
+    height: 500px;
+    justify-content: center;
+    align-items: center;
+}
+
+@keyframes table{
+    from{
+        background-color: rgb(255, 255, 255);
+    }
+    50%{
+        background-color: palevioletred;
+    }
+    to{
+        background-color: white;
+    }
+    
+}
+@keyframes tex{
+    from{
+        margin-bottom: 0px;
+    }
+    50%{
+        margin-bottom: 20px;
+    }
+    to{
+        margin-bottom: 0px;
+    }
+}
+.w1{
+    animation: 1s ease;
+    animation-name: table;
+}
+.let1{
+    animation: 1s ease;
+    animation-name: tex;
+}
+.w3{
+    animation: 1.1s ease;
+    animation-name: table;
+}
+.let3{
+    animation: 1.1s ease;
+    animation-name: tex;
+}
+.w5{
+    animation: 1.2s ease;
+    animation-name: table;
+}
+.let5{
+    animation: 1.2s ease;
+    animation-name: tex;
+}
+.w7{
+    animation: 1.3s ease;
+    animation-name: table;
+}
+.let7{
+    animation: 1.3s ease;
+    animation-name: tex;
+}
+.w9{
+    animation: 1.4s ease;
+    animation-name: table;
+}
+.let9{
+    animation: 1.4s ease;
+    animation-name: tex;
+}
+.w11{
+    animation: 1.5s ease;
+    animation-name: table;
+}
+.let11{
+    animation: 1.5s ease;
+    animation-name: tex;
+}
+.w13{
+    animation: 1.6s ease;
+    animation-name: table;
+}
+.let13{
+    animation: 1.6s ease;
+    animation-name: tex;
+}
+.w15{
+    animation: 1.7s ease;
+    animation-name: table;
+}
+.let15{
+    animation: 1.7s ease;
+    animation-name: tex;
+}
+.w17{
+    animation: 1.8s ease;
+    animation-name: table;
+}
+.let17{
+    animation: 1.8s ease;
+    animation-name: tex;
+}
+.w19{
+    animation: 1.9s ease;
+    animation-name: table;
+}
+.let19{
+    animation: 1.9s ease;
+    animation-name: tex;
+}
+
+
+
+.w2{
+    animation: 1s ease;
+    animation-name: table;
+}
+.let2{
+    animation: 1s ease;
+    animation-name: tex;
+}
+.w4{
+    animation: 1.1s ease;
+    animation-name: table;
+}
+.let4{
+    animation: 1.1s ease;
+    animation-name: tex;
+}
+.w6{
+    animation: 1.2s ease;
+    animation-name: table;
+}
+.let6{
+    animation: 1.2s ease;
+    animation-name: tex;
+}
+.w8{
+    animation: 1.3s ease;
+    animation-name: table;
+}
+.let8{
+    animation: 1.3s ease;
+    animation-name: tex;
+}
+.w10{
+    animation: 1.4s ease;
+    animation-name: table;
+}
+.let10{
+    animation: 1.4s ease;
+    animation-name: tex;
+}
+.w12{
+    animation: 1.5s ease;
+    animation-name: table;
+}
+.let12{
+    animation: 1.5s ease;
+    animation-name: tex;
+}
+.w14{
+    animation: 1.6s ease;
+    animation-name: table;
+}
+.let14{
+    animation: 1.6s ease;
+    animation-name: tex;
+}
+.w16{
+    animation: 1.7s ease;
+    animation-name: table;
+}
+.let16{
+    animation: 1.7s ease;
+    animation-name: tex;
+}
+.w18{
+    animation: 1.8s ease;
+    animation-name: table;
+}
+.let18{
+    animation: 1.8s ease;
+    animation-name: tex;
+}
+.w20{
+    animation: 1.9s ease;
+    animation-name: table;
+}
+.let20{
+    animation: 1.9s ease;
+    animation-name: tex;
+}
+
+
+
+.tablet{
+    display: flex;
+    width: 99vw;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    
+}
+td{
+    width: 40px;
+    height: 40px;
+    border: 1px solid black;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+tr{
+    display: flex;
+    flex-direction: row;
+}
+
+
+.w1_1{
+    animation: 2s ease;
+    animation-name: table;
+}
+.lett1_1{
+    animation: 2s ease;
+    animation-name: tex;
+}
+.w3_3{
+    animation: 2.1s ease;
+    animation-name: table;
+}
+.lett3_3{
+    animation: 2.1s ease;
+    animation-name: tex;
+}
+.w5_5{
+    animation: 2.2s ease;
+    animation-name: table;
+}
+.lett5_5{
+    animation: 2.2s ease;
+    animation-name: tex;
+}
+.w7_7{
+    animation: 2.3s ease;
+    animation-name: table;
+}
+.lett7_7{
+    animation: 2.3s ease;
+    animation-name: tex;
+}
+.w9_9{
+    animation: 2.4s ease;
+    animation-name: table;
+}
+.lett9_9{
+    animation: 2.4s ease;
+    animation-name: tex;
+}
+.w11_11{
+    animation: 2.5s ease;
+    animation-name: table;
+}
+.lett11_11{
+    animation: 2.5s ease;
+    animation-name: tex;
+}
+.w13_13{
+    animation: 2.6s ease;
+    animation-name: table;
+}
+.lett13_13{
+    animation: 2.6s ease;
+    animation-name: tex;
+}
+.w15_15{
+    animation: 2.7s ease;
+    animation-name: table;
+}
+.lett15_15{
+    animation: 2.7s ease;
+    animation-name: tex;
+}
+.w17_17{
+    animation: 2.8s ease;
+    animation-name: table;
+}
+.lett17_17{
+    animation: 2.8s ease;
+    animation-name: tex;
+}
+.w19_19{
+    animation: 2.9s ease;
+    animation-name: table;
+}
+.lett19_19{
+    animation: 2.9s ease;
+    animation-name: tex;
+}
+
+.w2_2{
+    animation: 2s ease;
+    animation-name: table;
+}
+.lett2_2{
+    animation: 2s ease;
+    animation-name: tex;
+}
+.w4_4{
+    animation: 2.1s ease;
+    animation-name: table;
+}
+.lett4_4{
+    animation: 2.1s ease;
+    animation-name: tex;
+}
+.w6_6{
+    animation: 2.2s ease;
+    animation-name: table;
+}
+.lett6_6{
+    animation: 2.2s ease;
+    animation-name: tex;
+}
+.w8_8{
+    animation: 2.3s ease;
+    animation-name: table;
+}
+.lett8_8{
+    animation: 2.3s ease;
+    animation-name: tex;
+}
+.w10_10{
+    animation: 2.4s ease;
+    animation-name: table;
+}
+.lett10_10{
+    animation: 2.4s ease;
+    animation-name: tex;
+}
+.w12_12{
+    animation: 2.5s ease;
+    animation-name: table;
+}
+.lett12_12{
+    animation: 2.5s ease;
+    animation-name: tex;
+}
+.w14_14{
+    animation: 2.6s ease;
+    animation-name: table;
+}
+.lett14_14{
+    animation: 2.6s ease;
+    animation-name: tex;
+}
+.w16_16{
+    animation: 2.7s ease;
+    animation-name: table;
+}
+.lett16_16{
+    animation: 2.7s ease;
+    animation-name: tex;
+}
+.w18_18{
+    animation: 2.8s ease;
+    animation-name: table;
+}
+.lett18_18{
+    animation: 2.8s ease;
+    animation-name: tex;
+}
+.w20_20{
+    animation: 2.9s ease;
+    animation-name: table;
+}
+.lett20_20{
+    animation: 2.9s ease;
+    animation-name: tex;
+}
+
+
+.w11w{
+    animation: 3s ease;
+    animation-name: table;
+}
+.let11w{
+    animation: 3s ease;
+    animation-name: tex;
+}
+.w33{
+    animation: 3.1s ease;
+    animation-name: table;
+}
+.let33{
+    animation: 3.1s ease;
+    animation-name: tex;
+}
+.w55{
+    animation: 3.2s ease;
+    animation-name: table;
+}
+.let55{
+    animation: 3.2s ease;
+    animation-name: tex;
+}
+.w77{
+    animation: 3.3s ease;
+    animation-name: table;
+}
+.let77{
+    animation: 3.3s ease;
+    animation-name: tex;
+}
+.w99{
+    animation: 3.4s ease;
+    animation-name: table;
+}
+.let99{
+    animation: 3.4s ease;
+    animation-name: tex;
+}.w1111{
+    animation: 3.5s ease;
+    animation-name: table;
+}
+.let1111{
+    animation: 3.5s ease;
+    animation-name: tex;
+}.w1313{
+    animation: 3.6s ease;
+    animation-name: table;
+}
+.let1313{
+    animation: 3.6s ease;
+    animation-name: tex;
+}.w1515{
+    animation: 3.7s ease;
+    animation-name: table;
+}
+.let1515{
+    animation: 3.7s ease;
+    animation-name: tex;
+}.w1717{
+    animation: 3.8s ease;
+    animation-name: table;
+}
+.let1717{
+    animation: 3.8s ease;
+    animation-name: tex;
+}.w1919{
+    animation: 3.9s ease;
+    animation-name: table;
+}
+.let1919{
+    animation: 3.9s ease;
+    animation-name: tex;
+}
+
+
+.w22{
+    animation: 3s ease;
+    animation-name: table;
+}
+.let22{
+    animation: 3s ease;
+    animation-name: tex;
+}
+.w44{
+    animation: 3.1s ease;
+    animation-name: table;
+}
+.let44{
+    animation: 3.1s ease;
+    animation-name: tex;
+}
+.w66{
+    animation: 3.2s ease;
+    animation-name: table;
+}
+.let66{
+    animation: 3.2s ease;
+    animation-name: tex;
+}
+.w88{
+    animation: 3.3s ease;
+    animation-name: table;
+}
+.let88{
+    animation: 3.3s ease;
+    animation-name: tex;
+}
+.w1010{
+    animation: 3.4s ease;
+    animation-name: table;
+}
+.let1010{
+    animation: 3.4s ease;
+    animation-name: tex;
+}
+.w1212{
+    animation: 3.5s ease;
+    animation-name: table;
+}
+.let1212{
+    animation: 3.5s ease;
+    animation-name: tex;
+}
+.w1414{
+    animation: 3.6s ease;
+    animation-name: table;
+}
+.let1414{
+    animation: 3.6s ease;
+    animation-name: tex;
+}
+.w1616{
+    animation: 3.7s ease;
+    animation-name: table;
+}
+.let1616{
+    animation: 3.7s ease;
+    animation-name: tex;
+}
+.w1818{
+    animation: 3.8s ease;
+    animation-name: table;
+}
+.let1818{
+    animation: 3.8s ease;
+    animation-name: tex;
+}
+.w2020{
+    animation: 3.9s ease;
+    animation-name: table;
+}
+.let2020{
+    animation: 3.9s ease;
+    animation-name: tex;
+}
+
+.w1q{
+    animation: 4s ease;
+    animation-name: table;
+}
+.let1q{
+    animation: 4s ease;
+    animation-name: tex;
+}
+.w3q{
+    animation: 4.1s ease;
+    animation-name: table;
+}
+.let3q{
+    animation: 4.1s ease;
+    animation-name: tex;
+}
+.w5q{
+    animation: 4.2s ease;
+    animation-name: table;
+}
+.let5q{
+    animation: 4.2s ease;
+    animation-name: tex;
+}
+.w7q{
+    animation: 4.3s ease;
+    animation-name: table;
+}
+.let7q{
+    animation: 4.3s ease;
+    animation-name: tex;
+}
+.w9q{
+    animation: 4.4s ease;
+    animation-name: table;
+}
+.let9q{
+    animation: 4.4s ease;
+    animation-name: tex;
+}
+.w11q{
+    animation: 4.5s ease;
+    animation-name: table;
+}
+.let11q{
+    animation: 4.5s ease;
+    animation-name: tex;
+}
+.w13q{
+    animation: 4.6s ease;
+    animation-name: table;
+}
+.let13q{
+    animation: 4.6s ease;
+    animation-name: tex;
+}
+.w15q{
+    animation: 4.7s ease;
+    animation-name: table;
+}
+.let15q{
+    animation: 4.7s ease;
+    animation-name: tex;
+}
+.w17q{
+    animation: 4.8s ease;
+    animation-name: table;
+}
+.let17q{
+    animation: 4.8s ease;
+    animation-name: tex;
+}
+.w19q{
+    animation: 4.9s ease;
+    animation-name: table;
+}
+.let19q{
+    animation: 4.9s ease;
+    animation-name: tex;
+}
+
+
+.w2q{
+    animation: 4s ease;
+    animation-name: table;
+}
+.let2q{
+    animation: 4s ease;
+    animation-name: tex;
+}
+.w4q{
+    animation: 4.1s ease;
+    animation-name: table;
+}
+.let4q{
+    animation: 4.1s ease;
+    animation-name: tex;
+}
+.w6q{
+    animation: 4.2s ease;
+    animation-name: table;
+}
+.let6q{
+    animation: 4.2s ease;
+    animation-name: tex;
+}
+.w8q{
+    animation: 4.3s ease;
+    animation-name: table;
+}
+.let8q{
+    animation: 4.3s ease;
+    animation-name: tex;
+}
+.w10q{
+    animation: 4.4s ease;
+    animation-name: table;
+}
+.let10q{
+    animation: 4.4s ease;
+    animation-name: tex;
+}
+.w12q{
+    animation: 4.5s ease;
+    animation-name: table;
+}
+.let12q{
+    animation: 4.5s ease;
+    animation-name: tex;
+}
+.w14q{
+    animation: 4.6s ease;
+    animation-name: table;
+}
+.let14q{
+    animation: 4.6s ease;
+    animation-name: tex;
+}
+.w16q{
+    animation: 4.7s ease;
+    animation-name: table;
+}
+.let16q{
+    animation: 4.7s ease;
+    animation-name: tex;
+}
+.w18q{
+    animation: 4.8s ease;
+    animation-name: table;
+}
+.let18q{
+    animation: 4.8s ease;
+    animation-name: tex;
+}
+.w20q{
+    animation: 4.9s ease;
+    animation-name: table;
+}
+.let20q{
+    animation: 4.9s ease;
+    animation-name: tex;
+}
+
+.w1w{
+    animation: 5s ease;
+    animation-name: table;
+}
+.let1w{
+    animation: 5s ease;
+    animation-name: tex;
+}
+.w3w{
+    animation: 5.1s ease;
+    animation-name: table;
+}
+.let3w{
+    animation: 5.1s ease;
+    animation-name: tex;
+}
+.w5w{
+    animation: 5.2s ease;
+    animation-name: table;
+}
+.let5w{
+    animation: 5.2s ease;
+    animation-name: tex;
+}
+
+.w7w{
+    animation: 5.3s ease;
+    animation-name: table;
+}
+.let7w{
+    animation: 5.3s ease;
+    animation-name: tex;
+}
+.w9w{
+    animation: 5.4s ease;
+    animation-name: table;
+}
+.let9w{
+    animation: 5.4s ease;
+    animation-name: tex;
+}
+.w11w1{
+    animation: 5.5s ease;
+    animation-name: table;
+}
+.let11w1{
+    animation: 5.5s ease;
+    animation-name: tex;
+}
+.w13w{
+    animation: 5.6s ease;
+    animation-name: table;
+}
+.let13w{
+    animation: 5.6s ease;
+    animation-name: tex;
+}
+.w15w{
+    animation: 5.7s ease;
+    animation-name: table;
+}
+.let15w{
+    animation: 5.7s ease;
+    animation-name: tex;
+}
+.w17w{
+    animation: 5.8s ease;
+    animation-name: table;
+}
+.let17w{
+    animation: 5.8s ease;
+    animation-name: tex;
+}
+.w19w{
+    animation: 5.9s ease;
+    animation-name: table;
+}
+.let19w{
+    animation: 5.9s ease;
+    animation-name: tex;
+}
+.w2w{
+    animation: 5s ease;
+    animation-name: table;
+}
+.let2w{
+    animation: 5s ease;
+    animation-name: tex;
+}
+.w4w{
+    animation: 5.1s ease;
+    animation-name: table;
+}
+.let4w{
+    animation: 5.1s ease;
+    animation-name: tex;
+}
+.w6w{
+    animation: 5.2s ease;
+    animation-name: table;
+}
+.let6w{
+    animation: 5.2s ease;
+    animation-name: tex;
+}
+
+.w8w{
+    animation: 5.3s ease;
+    animation-name: table;
+}
+.let8w{
+    animation: 5.3s ease;
+    animation-name: tex;
+}
+.w10w{
+    animation: 5.4s ease;
+    animation-name: table;
+}
+.let10w{
+    animation: 5.4s ease;
+    animation-name: tex;
+}
+.w12w{
+    animation: 5.5s ease;
+    animation-name: table;
+}
+.let12w{
+    animation: 5.5s ease;
+    animation-name: tex;
+}
+.w14w{
+    animation: 5.6s ease;
+    animation-name: table;
+}
+.let14w{
+    animation: 5.6s ease;
+    animation-name: tex;
+}
+.w16w{
+    animation: 5.7s ease;
+    animation-name: table;
+}
+.let16w{
+    animation: 5.7s ease;
+    animation-name: tex;
+}
+.w18w{
+    animation: 5.8s ease;
+    animation-name: table;
+}
+.let18w{
+    animation: 5.8s ease;
+    animation-name: tex;
+}
+.w20w{
+    animation: 5.9s ease;
+    animation-name: table;
+}
+.let20w{
+    animation: 5.9s ease;
+    animation-name: tex;
+}
+
+
+.w1e{
+    animation: 6s ease;
+    animation-name: table;
+}
+.let1e{
+    animation: 6s ease;
+    animation-name: tex;
+}
+.w3e{
+    animation: 6.1s ease;
+    animation-name: table;
+}
+.let3e{
+    animation: 6.1s ease;
+    animation-name: tex;
+}
+.w5e{
+    animation: 6.2s ease;
+    animation-name: table;
+}
+.let5e{
+    animation: 6.2s ease;
+    animation-name: tex;
+}
+
+.w7e{
+    animation: 6.3s ease;
+    animation-name: table;
+}
+.let7e{
+    animation: 6.3s ease;
+    animation-name: tex;
+}
+.w9e{
+    animation: 6.4s ease;
+    animation-name: table;
+}
+.let9e{
+    animation: 6.4s ease;
+    animation-name: tex;
+}
+.w11e{
+    animation: 6.5s ease;
+    animation-name: table;
+}
+.let11e{
+    animation: 6.5s ease;
+    animation-name: tex;
+}
+.w13e{
+    animation: 6.6s ease;
+    animation-name: table;
+}
+.let13e{
+    animation: 6.6s ease;
+    animation-name: tex;
+}
+.w15e{
+    animation: 6.7s ease;
+    animation-name: table;
+}
+.let15e{
+    animation: 6.7s ease;
+    animation-name: tex;
+}
+.w17e{
+    animation: 6.8s ease;
+    animation-name: table;
+}
+.let17e{
+    animation: 6.8s ease;
+    animation-name: tex;
+}
+.w19e{
+    animation: 6.9s ease;
+    animation-name: table;
+}
+.let19e{
+    animation: 6.9s ease;
+    animation-name: tex;
+}
+
+
+.w2e{
+    animation: 6s ease;
+    animation-name: table;
+}
+.let2e{
+    animation: 6s ease;
+    animation-name: tex;
+}
+.w4e{
+    animation: 6.1s ease;
+    animation-name: table;
+}
+.let4e{
+    animation: 6.1s ease;
+    animation-name: tex;
+}
+.w6e{
+    animation: 6.2s ease;
+    animation-name: table;
+}
+.let6e{
+    animation: 6.2s ease;
+    animation-name: tex;
+}
+
+.w8e{
+    animation: 6.3s ease;
+    animation-name: table;
+}
+.let8e{
+    animation: 6.3s ease;
+    animation-name: tex;
+}
+.w10e{
+    animation: 6.4s ease;
+    animation-name: table;
+}
+.let10e{
+    animation: 6.4s ease;
+    animation-name: tex;
+}
+.w12e{
+    animation: 6.5s ease;
+    animation-name: table;
+}
+.let12e{
+    animation: 6.5s ease;
+    animation-name: tex;
+}
+.w14e{
+    animation: 6.6s ease;
+    animation-name: table;
+}
+.let14e{
+    animation: 6.6s ease;
+    animation-name: tex;
+}
+.w16e{
+    animation: 6.7s ease;
+    animation-name: table;
+}
+.let16e{
+    animation: 6.7s ease;
+    animation-name: tex;
+}
+.w18e{
+    animation: 6.8s ease;
+    animation-name: table;
+}
+.let18e{
+    animation: 6.8s ease;
+    animation-name: tex;
+}
+.w20e{
+    animation: 6.9s ease;
+    animation-name: table;
+}
+.let20e{
+    animation: 6.9s ease;
+    animation-name: tex;
+}
+
+
+.w1a{
+    animation: 7s ease;
+    animation-name: table;
+}
+.let1a{
+    animation: 7s ease;
+    animation-name: tex;
+}
+.w3a{
+    animation: 7.1s ease;
+    animation-name: table;
+}
+.let3a{
+    animation: 7.1s ease;
+    animation-name: tex;
+}
+.w5a{
+    animation: 7.2s ease;
+    animation-name: table;
+}
+.let5a{
+    animation: 7.2s ease;
+    animation-name: tex;
+}
+
+.w7a{
+    animation: 7.3s ease;
+    animation-name: table;
+}
+.let7a{
+    animation: 7.3s ease;
+    animation-name: tex;
+}
+.w9a{
+    animation: 7.4s ease;
+    animation-name: table;
+}
+.let9a{
+    animation: 7.4s ease;
+    animation-name: tex;
+}
+.w11a{
+    animation: 7.5s ease;
+    animation-name: table;
+}
+.let11a{
+    animation: 7.5s ease;
+    animation-name: tex;
+}
+.w13a{
+    animation: 7.6s ease;
+    animation-name: table;
+}
+.let13a{
+    animation: 7.6s ease;
+    animation-name: tex;
+}
+.w15a{
+    animation: 7.7s ease;
+    animation-name: table;
+}
+.let15a{
+    animation: 7.7s ease;
+    animation-name: tex;
+}
+.w17a{
+    animation: 7.8s ease;
+    animation-name: table;
+}
+.let17a{
+    animation: 7.8s ease;
+    animation-name: tex;
+}
+.w19a{
+    animation: 7.9s ease;
+    animation-name: table;
+}
+.let19a{
+    animation: 7.9s ease;
+    animation-name: tex;
+}
+
+.w2a{
+    animation: 7s ease;
+    animation-name: table;
+}
+.let2a{
+    animation: 7s ease;
+    animation-name: tex;
+}
+.w4a{
+    animation: 7.1s ease;
+    animation-name: table;
+}
+.let4a{
+    animation: 7.1s ease;
+    animation-name: tex;
+}
+
+.w6a{
+    animation: 7.2s ease;
+    animation-name: table;
+}
+.let6a{
+    animation: 7.2s ease;
+    animation-name: tex;
+}
+.w8a{
+    animation: 7.3s ease;
+    animation-name: table;
+}
+.let8a{
+    animation: 7.3s ease;
+    animation-name: tex;
+}
+.w10a{
+    animation: 7.4s ease;
+    animation-name: table;
+}
+.let10a{
+    animation: 7.4s ease;
+    animation-name: tex;
+}
+.w12a{
+    animation: 7.5s ease;
+    animation-name: table;
+}
+.let12a{
+    animation: 7.5s ease;
+    animation-name: tex;
+}
+.w14a{
+    animation: 7.6s ease;
+    animation-name: table;
+}
+.let14a{
+    animation: 7.6s ease;
+    animation-name: tex;
+}
+.w16a{
+    animation: 7.7s ease;
+    animation-name: table;
+}
+.let16a{
+    animation: 7.7s ease;
+    animation-name: tex;
+}
+.w18a{
+    animation: 7.8s ease;
+    animation-name: table;
+}
+.let18a{
+    animation: 7.8s ease;
+    animation-name: tex;
+}
+.w20a{
+    animation: 7.9s ease;
+    animation-name: table;
+}
+.let20a{
+    animation: 7.9s ease;
+    animation-name: tex;
+}
+
+
+.w2s{
+    animation:8s ease;
+    animation-name: table;
+}
+.let2s{
+    animation: 8s ease;
+    animation-name: tex;
+}
+.w4s{
+    animation: 8.1s ease;
+    animation-name: table;
+}
+.let4s{
+    animation: 8.1s ease;
+    animation-name: tex;
+}
+
+.w6s{
+    animation: 8.2s ease;
+    animation-name: table;
+}
+.let6s{
+    animation: 8.2s ease;
+    animation-name: tex;
+}
+.w8s{
+    animation: 8.3s ease;
+    animation-name: table;
+}
+.let8s{
+    animation: 8.3s ease;
+    animation-name: tex;
+}
+.w10s{
+    animation: 8.4s ease;
+    animation-name: table;
+}
+.let10s{
+    animation: 8.4s ease;
+    animation-name: tex;
+}
+.w12s{
+    animation: 8.5s ease;
+    animation-name: table;
+}
+.let12s{
+    animation: 8.5s ease;
+    animation-name: tex;
+}
+.w14s{
+    animation: 8.6s ease;
+    animation-name: table;
+}
+.let14s{
+    animation: 8.6s ease;
+    animation-name: tex;
+}
+.w16s{
+    animation: 8.7s ease;
+    animation-name: table;
+}
+.let16s{
+    animation: 8.7s ease;
+    animation-name: tex;
+}
+.w18s{
+    animation: 8.8s ease;
+    animation-name: table;
+}
+.let18s{
+    animation: 8.8s ease;
+    animation-name: tex;
+}
+.w20s{
+    animation: 8.9s ease;
+    animation-name: table;
+}
+.let20s{
+    animation: 8.9s ease;
+    animation-name: tex;
+}
+
+
+.w1s{
+    animation:8s ease;
+    animation-name: table;
+}
+.let1s{
+    animation: 8s ease;
+    animation-name: tex;
+}
+.w3s{
+    animation: 8.1s ease;
+    animation-name: table;
+}
+.let3s{
+    animation: 8.1s ease;
+    animation-name: tex;
+}
+
+.w5s{
+    animation: 8.2s ease;
+    animation-name: table;
+}
+.let5s{
+    animation: 8.2s ease;
+    animation-name: tex;
+}
+.w7s{
+    animation: 8.3s ease;
+    animation-name: table;
+}
+.let7s{
+    animation: 8.3s ease;
+    animation-name: tex;
+}
+.w9s{
+    animation: 8.4s ease;
+    animation-name: table;
+}
+.let9s{
+    animation: 8.4s ease;
+    animation-name: tex;
+}
+.w11s{
+    animation: 8.5s ease;
+    animation-name: table;
+}
+.let11s{
+    animation: 8.5s ease;
+    animation-name: tex;
+}
+.w13s{
+    animation: 8.6s ease;
+    animation-name: table;
+}
+.let13s{
+    animation: 8.6s ease;
+    animation-name: tex;
+}
+.w15s{
+    animation: 8.7s ease;
+    animation-name: table;
+}
+.let15s{
+    animation: 8.7s ease;
+    animation-name: tex;
+}
+.w17s{
+    animation: 8.8s ease;
+    animation-name: table;
+}
+.let17s{
+    animation: 8.8s ease;
+    animation-name: tex;
+}
+.w19s{
+    animation: 8.9s ease;
+    animation-name: table;
+}
+.let19s{
+    animation: 8.9s ease;
+    animation-name: tex;
+}
+
+.w2d{
+    animation:9s ease;
+    animation-name: table;
+}
+.let2d{
+    animation: 9s ease;
+    animation-name: tex;
+}
+.w4d{
+    animation: 9.1s ease;
+    animation-name: table;
+}
+.let4d{
+    animation: 9.1s ease;
+    animation-name: tex;
+}
+
+.w6d{
+    animation: 9.2s ease;
+    animation-name: table;
+}
+.let6d{
+    animation: 9.2s ease;
+    animation-name: tex;
+}
+.w8d{
+    animation: 9.3s ease;
+    animation-name: table;
+}
+.let8d{
+    animation: 9.3s ease;
+    animation-name: tex;
+}
+.w10d{
+    animation: 9.4s ease;
+    animation-name: table;
+}
+.let10d{
+    animation: 9.4s ease;
+    animation-name: tex;
+}
+.w12d{
+    animation: 9.5s ease;
+    animation-name: table;
+}
+.let12d{
+    animation: 9.5s ease;
+    animation-name: tex;
+}
+.w14d{
+    animation: 9.6s ease;
+    animation-name: table;
+}
+.let14d{
+    animation: 9.6s ease;
+    animation-name: tex;
+}
+.w16d{
+    animation: 9.7s ease;
+    animation-name: table;
+}
+.let16d{
+    animation: 9.7s ease;
+    animation-name: tex;
+}
+.w18d{
+    animation: 9.8s ease;
+    animation-name: table;
+}
+.let18d{
+    animation: 9.8s ease;
+    animation-name: tex;
+}
+.w20d{
+    animation: 9.9s ease;
+    animation-name: table;
+}
+.let20d{
+    animation: 9.9s ease;
+    animation-name: tex;
+}
+
+
+.w1d{
+    animation:9s ease;
+    animation-name: table;
+}
+.let1d{
+    animation: 9s ease;
+    animation-name: tex;
+}
+.w3d{
+    animation: 9.1s ease;
+    animation-name: table;
+}
+.let3d{
+    animation: 9.1s ease;
+    animation-name: tex;
+}
+
+.w5d{
+    animation: 9.2s ease;
+    animation-name: table;
+}
+.let5d{
+    animation: 9.2s ease;
+    animation-name: tex;
+}
+.w7d{
+    animation: 9.3s ease;
+    animation-name: table;
+}
+.let7d{
+    animation: 9.3s ease;
+    animation-name: tex;
+}
+.w9d{
+    animation: 9.4s ease;
+    animation-name: table;
+}
+.let9d{
+    animation: 9.4s ease;
+    animation-name: tex;
+}
+.w11d{
+    animation: 9.5s ease;
+    animation-name: table;
+}
+.let11d{
+    animation: 9.5s ease;
+    animation-name: tex;
+}
+.w13d{
+    animation: 9.6s ease;
+    animation-name: table;
+}
+.let13d{
+    animation: 9.6s ease;
+    animation-name: tex;
+}
+.w15d{
+    animation: 9.7s ease;
+    animation-name: table;
+}
+.let15d{
+    animation: 9.7s ease;
+    animation-name: tex;
+}
+.w17d{
+    animation: 9.8s ease;
+    animation-name: table;
+}
+.let17d{
+    animation: 9.8s ease;
+    animation-name: tex;
+}
+.w19d{
+    animation: 9.9s ease;
+    animation-name: table;
+}
+.let19d{
+    animation: 9.9s ease;
+    animation-name: tex;
+}
+
+
+.w2f{
+    animation:10s ease;
+    animation-name: table;
+}
+.let2f{
+    animation: 10s ease;
+    animation-name: tex;
+}
+.w4f{
+    animation: 10.1s ease;
+    animation-name: table;
+}
+.let4f{
+    animation: 10.1s ease;
+    animation-name: tex;
+}
+
+.w6f{
+    animation: 10.2s ease;
+    animation-name: table;
+}
+.let6f{
+    animation: 10.2s ease;
+    animation-name: tex;
+}
+.w8f{
+    animation: 10.3s ease;
+    animation-name: table;
+}
+.let8f{
+    animation: 10.3s ease;
+    animation-name: tex;
+}
+.w10f{
+    animation: 10.4s ease;
+    animation-name: table;
+}
+.let10f{
+    animation: 10.4s ease;
+    animation-name: tex;
+}
+.w12f{
+    animation: 10.5s ease;
+    animation-name: table;
+}
+.let12f{
+    animation: 10.5s ease;
+    animation-name: tex;
+}
+.w14f{
+    animation: 10.6s ease;
+    animation-name: table;
+}
+.let14f{
+    animation: 10.6s ease;
+    animation-name: tex;
+}
+.w16f{
+    animation: 10.7s ease;
+    animation-name: table;
+}
+.let16f{
+    animation: 10.7s ease;
+    animation-name: tex;
+}
+.w18f{
+    animation: 10.8s ease;
+    animation-name: table;
+}
+.let18f{
+    animation: 10.8s ease;
+    animation-name: tex;
+}
+.w20f{
+    animation: 10.9s ease;
+    animation-name: table;
+}
+.let20f{
+    animation: 10.9s ease;
+    animation-name: tex;
+}
+
+.w1f{
+    animation:10s ease;
+    animation-name: table;
+}
+.let1f{
+    animation: 10s ease;
+    animation-name: tex;
+}
+.w3f{
+    animation: 10.1s ease;
+    animation-name: table;
+}
+.let3f{
+    animation: 10.1s ease;
+    animation-name: tex;
+}
+
+.w5f{
+    animation: 10.2s ease;
+    animation-name: table;
+}
+.let5f{
+    animation: 10.2s ease;
+    animation-name: tex;
+}
+.w7f{
+    animation: 10.3s ease;
+    animation-name: table;
+}
+.let7f{
+    animation: 10.3s ease;
+    animation-name: tex;
+}
+.w9f{
+    animation: 10.4s ease;
+    animation-name: table;
+}
+.let9f{
+    animation: 10.4s ease;
+    animation-name: tex;
+}
+.w11f{
+    animation: 10.5s ease;
+    animation-name: table;
+}
+.let11f{
+    animation: 10.5s ease;
+    animation-name: tex;
+}
+.w13f{
+    animation: 10.6s ease;
+    animation-name: table;
+}
+.let13f{
+    animation: 10.6s ease;
+    animation-name: tex;
+}
+.w15f{
+    animation: 10.7s ease;
+    animation-name: table;
+}
+.let15f{
+    animation: 10.7s ease;
+    animation-name: tex;
+}
+.w17f{
+    animation: 10.8s ease;
+    animation-name: table;
+}
+.let17f{
+    animation: 10.8s ease;
+    animation-name: tex;
+}
+.w19f{
+    animation: 10.9s ease;
+    animation-name: table;
+}
+.let19f{
+    animation: 10.9s ease;
+    animation-name: tex;
+}
+
+
+
+
+
+
+
+
